@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="稳定减脂食谱">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#456f7f"/><stop offset=".55" stop-color="#adc9c5"/><stop offset="1" stop-color="#f0a77d"/></linearGradient></defs>
+  <rect width="640" height="360" rx="44" fill="url(#g)"/>
+  <circle cx="150" cy="118" r="70" fill="#fff8ea" opacity=".32"/>
+  <circle cx="502" cy="236" r="92" fill="#fff" opacity=".18"/>
+  <path d="M218 140h206v104H218z" fill="#fffaf0" opacity=".82"/>
+  <path d="M250 176h142M250 210h96" stroke="#5b8d83" stroke-width="16" stroke-linecap="round" opacity=".65"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240" role="img" aria-label="米饭鸡胸肉西兰花">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#edf8f2"/>
+      <stop offset=".58" stop-color="#fff7e8"/>
+      <stop offset="1" stop-color="#e7f1fb"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="34" fill="url(#bg)"/>
+  <ellipse cx="158" cy="152" rx="110" ry="56" fill="#fffdf8"/>
+  <ellipse cx="112" cy="137" rx="43" ry="31" fill="#fbf7e9"/>
+  <path d="M175 107c32 4 54 24 50 48-4 23-34 35-70 28-36-8-57-31-48-53 8-20 36-27 68-23z" fill="#e0a05d"/>
+  <path d="M201 104c18-20 45-12 46 9-21 1-34 7-46-9z" fill="#66a878"/>
+  <path d="M230 137c22-17 47-7 44 15-20-1-33 4-44-15z" fill="#74b887"/>
+  <circle cx="94" cy="145" r="7" fill="#d7d1c1"/>
+  <circle cx="118" cy="129" r="6" fill="#d7d1c1"/>
+  <path d="M83 190c47 18 109 18 159 0" fill="none" stroke="#24463e" stroke-width="10" stroke-linecap="round" opacity=".12"/>
+</svg>

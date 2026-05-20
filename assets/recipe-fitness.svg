@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="训练日高蛋白食谱">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#233f55"/><stop offset=".52" stop-color="#5d9edc"/><stop offset="1" stop-color="#f2d39a"/></linearGradient></defs>
+  <rect width="640" height="360" rx="44" fill="url(#g)"/>
+  <circle cx="482" cy="98" r="74" fill="#fff" opacity=".18"/>
+  <path d="M142 190h180" stroke="#fffaf0" stroke-width="28" stroke-linecap="round" opacity=".9"/>
+  <rect x="102" y="154" width="54" height="72" rx="18" fill="#fffaf0" opacity=".9"/>
+  <rect x="308" y="154" width="54" height="72" rx="18" fill="#fffaf0" opacity=".9"/>
+  <path d="M418 227c54-72 93-71 121 0" fill="none" stroke="#fffaf0" stroke-width="20" stroke-linecap="round" opacity=".78"/>
+</svg>

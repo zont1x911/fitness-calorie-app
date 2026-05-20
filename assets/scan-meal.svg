@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-label="拍照识别餐盘">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef8f3"/>
+      <stop offset=".5" stop-color="#fff5df"/>
+      <stop offset="1" stop-color="#e9f3fb"/>
+    </linearGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-opacity=".18" flood-color="#203b35"/></filter>
+  </defs>
+  <rect width="640" height="420" rx="48" fill="url(#bg)"/>
+  <ellipse cx="322" cy="238" rx="210" ry="112" fill="#fffefa" filter="url(#sh)"/>
+  <ellipse cx="230" cy="220" rx="72" ry="52" fill="#fbf7e8"/>
+  <path d="M333 165c69 1 116 44 98 91-20 53-122 64-172 13-45-45 6-105 74-104z" fill="#e09a58"/>
+  <path d="M422 158c43-30 88-10 91 28-43 2-72 14-91-28z" fill="#65a978"/>
+  <path d="M411 252c49-24 88-4 84 37-44-3-71 6-84-37z" fill="#79bd8b"/>
+  <circle cx="220" cy="230" r="10" fill="#d7cfbe"/>
+  <circle cx="252" cy="205" r="9" fill="#d7cfbe"/>
+  <circle cx="277" cy="238" r="8" fill="#d7cfbe"/>
+  <path d="M168 335c94 39 239 40 332 0" fill="none" stroke="#24463e" stroke-width="16" stroke-linecap="round" opacity=".12"/>
+</svg>
