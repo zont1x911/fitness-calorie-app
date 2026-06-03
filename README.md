@@ -50,7 +50,67 @@ FitCal 是一个面向减脂期饮食记录的移动端网页 App 原型，帮�
 
 ## 当前版本
 
-当前版本是纯前端 UI 原型，使用 HTML、CSS 和 JavaScript 实现。页面数据来自 `script.js` 中的 mock 数据对象，身份切换、学校食堂估算、外卖对比和建议文案均为前端静态模拟。底层计算逻辑后续由 C 语言实现。
+当前版本包含纯前端 UI 原型和一个 C 语言底层计算环境。页面数据目前仍主要来自 `script.js` 中的 mock 数据对象，身份切换、学校食堂估算、外卖对比和建议文案均为前端静态模拟。C 语言部分已经在 `c-core/` 中预留 BMI / BMR / TDEE / 热量缺口 / 蛋白质和脂肪推荐的计算接口，后续可以逐步替换前端 mock 数据。
+
+## C 语言底层环境
+
+项目已新增 `c-core/` 目录，用于开发底层计算逻辑：
+
+```text
+c-core/
+├── include/
+│   └── fitcal.h
+├── src/
+│   └── fitcal.c
+├── tests/
+│   └── test_fitcal.c
+├── Makefile
+└── README.md
+```
+
+当前 C Core 支持：
+
+- BMI 计算
+- BMR 计算，使用 Mifflin-St Jeor 公式
+- TDEE 计算，使用项目内活动系数
+- 推荐热量缺口：400 - 600 kcal / 天
+- 减脂建议摄入区间
+- 蛋白质推荐区间
+- 脂肪推荐区间
+
+本地或 Codespaces 中运行：
+
+```bash
+make -C c-core test
+```
+
+测试数据与前端 mock 用户对齐：
+
+- 年龄：19
+- 性别：男
+- 身高：173 cm
+- 体重：71 kg
+- 训练频率：每周 3-5 次
+
+预期结果接近：
+
+- BMI：23.7
+- BMR：约 1700 kcal
+- TDEE：约 2400 kcal
+- 减脂建议摄入：约 1800 - 2000 kcal
+- 蛋白质：约 115 - 145g / 天
+- 脂肪：约 45 - 60g / 天
+
+## GitHub 开发环境
+
+项目已配置：
+
+- GitHub Actions：`.github/workflows/c-core.yml`
+  - 每次 push / pull request 到 `main` 时自动安装 C 编译工具并运行 `make -C c-core test`
+- GitHub Codespaces / Dev Container：`.devcontainer/devcontainer.json`
+  - 使用 C/C++ 开发镜像
+  - 预装 VS Code C/C++ 与 Makefile 插件
+  - 创建环境后自动运行 C Core 测试
 
 ## 本次 UI 升级
 

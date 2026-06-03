@@ -1,4 +1,8 @@
 ﻿fitcal-webapp-package.zip
 .DS_Store
 Thumbs.db
+c-core/build/
+*.o
+*.obj
+*.exe
 
